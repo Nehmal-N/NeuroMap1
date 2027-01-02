@@ -1,0 +1,3 @@
+Dataset,Images,Batches,Elapsed_Seconds,Images_Per_Second,Status
+Training,3964,124,82.12,48.27,PASS
+Validation,991,31,5.21,190.36,PASS

@@ -1,0 +1,3 @@
+phase,method,epoch,validation_loss,validation_accuracy,checkpoint,selected
+Phase 1,Transfer Learning,7,0.2185741811990738,0.914228081703186,/content/drive/MyDrive/NeuroMap1/models/classification/checkpoints/20270102_085756/mobilenet_phase1_best.keras,False
+Phase 2,Fine-Tuning,8,0.1924244910478592,0.9344096779823303,/content/drive/MyDrive/NeuroMap1/models/classification/checkpoints/20270102_085756/mobilenet_phase2_best.keras,True

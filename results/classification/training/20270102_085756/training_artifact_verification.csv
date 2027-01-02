@@ -1,0 +1,17 @@
+File,Relative_Path,Size_KB,Status
+mobilenet_phase1_best.keras,models/classification/checkpoints/20270102_085756/mobilenet_phase1_best.keras,14485.38,PASS
+mobilenet_phase2_best.keras,models/classification/checkpoints/20270102_085756/mobilenet_phase2_best.keras,28966.4,PASS
+mobilenet_classifier.keras,models/classification/mobilenet_classifier.keras,13446.98,PASS
+mobilenet_model_metadata.json,models/classification/mobilenet_model_metadata.json,1.55,PASS
+local_dataset_benchmark.csv,results/classification/training/local_dataset_benchmark.csv,0.13,PASS
+mobilenet_training_config.json,results/classification/training/20270102_085756/mobilenet_training_config.json,4.56,PASS
+phase1_training_log.csv,results/classification/training/20270102_085756/phase1_training_log.csv,1.25,PASS
+phase1_training_history.csv,results/classification/training/20270102_085756/phase1_training_history.csv,1.24,PASS
+phase2_training_log.csv,results/classification/training/20270102_085756/phase2_training_log.csv,1.35,PASS
+phase2_training_history.csv,results/classification/training/20270102_085756/phase2_training_history.csv,1.34,PASS
+combined_training_history.csv,results/classification/training/20270102_085756/combined_training_history.csv,2.97,PASS
+checkpoint_comparison.csv,results/classification/training/20270102_085756/checkpoint_comparison.csv,0.42,PASS
+phase_performance_comparison.csv,results/classification/training/20270102_085756/phase_performance_comparison.csv,0.35,PASS
+mobilenet_training_curves.png,results/classification/training/20270102_085756/plots/mobilenet_training_curves.png,371.48,PASS
+mobilenet_learning_rate.png,results/classification/training/20270102_085756/plots/mobilenet_learning_rate.png,113.05,PASS
+mobilenet_phase_comparison.png,results/classification/training/20270102_085756/plots/mobilenet_phase_comparison.png,200.83,PASS
